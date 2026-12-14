@@ -10,10 +10,7 @@
 
 <a href="https://github.com/ahmedhussain08">GitHub</a>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ahmedhussain08&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=ahmedhussain08&mode=dark&v=2026-11-11" width="100%" alt="About ahmedhussain08: Open-source maintainer" />
-</picture>
+<img src="header.png" width="100%" alt="ahmedhussain08, full stack developer working on nexustrace" />
 
 ### Up close
 
